@@ -4,6 +4,10 @@ C++20 Actor 메일박스와 Worker 스케줄러의 작은 독립 라이브러리
 
 이 저장소에는 게임 규칙, HTTP 서버, JSON 저장이 들어있지 않다. DefenseGame은 이 라이브러리의 소비자다.
 
+## 학습 입구
+
+[공개 학습 입구](index.html)는 비공개 HTML 학습 파일의 위치와 아이패드 다운로드 방법을 안내한다. 이론·문제·해설은 비공개 `DefenseGame-Docs`에만 있다.
+
 ## 빌드와 테스트
 
 Apple Clang과 Xcode Command Line Tools만 설치된 macOS에서는 다음 명령으로 테스트할 수 있다.
